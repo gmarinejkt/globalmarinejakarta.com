@@ -194,5 +194,12 @@
     "matchedTitle": "Peralatan Safety K3 Kapal: Panduan Lengkap dan Pemilihan Tepat di 2026",
     "taggedAt": "2026-10-28T12:18:24.910Z",
     "algoVersion": 2
+  },
+  "peralatan safety di kapal": {
+    "reason": "similar to existing article",
+    "matchedFile": "peralatan-safety-k3.md",
+    "matchedTitle": "Peralatan Safety K3 Kapal: Panduan Lengkap dan Pemilihan Tepat di 2026",
+    "taggedAt": "2026-11-24T17:06:27.403Z",
+    "algoVersion": 2
   }
 }
