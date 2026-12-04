@@ -201,5 +201,12 @@
     "matchedTitle": "Peralatan Safety K3 Kapal: Panduan Lengkap dan Pemilihan Tepat di 2026",
     "taggedAt": "2026-11-24T17:06:27.403Z",
     "algoVersion": 2
+  },
+  "perlengkapan safety las": {
+    "reason": "similar to existing article",
+    "matchedFile": "distributor-perlengkapan-safetyperalatan-safety-las.md",
+    "matchedTitle": "Distributor Perlengkapan Safety Peralatan Safety Las: Panduan Lengkap untuk Kapal dan Industri Maritim",
+    "taggedAt": "2026-12-04T14:27:59.287Z",
+    "algoVersion": 2
   }
 }
